@@ -21,7 +21,7 @@ import {
 
 const navItems: NavItem[] = [
   {
-    path: '/agents',
+    path: '/dashboard',
     label: 'Dashboard',
     icon: <LayoutDashboard className="w-5 h-5" />
   },
@@ -31,7 +31,7 @@ const navItems: NavItem[] = [
     icon: <BarChart3 className="w-5 h-5" />
   },
   {
-    path: '/',
+    path: '/agents',
     label: 'Agents',
     icon: <Bot className="w-5 h-5" />
   },
